@@ -4,7 +4,7 @@ RegDoc Q&A single-page application — Angular + TypeScript.
 
 ## Purpose
 
-`atlas-frontend` is the browser client for the Atlas RegDoc Q&A demo. It lets users ask regulatory-document questions, receive streamed answers, inspect source citations, and monitor per-key token and cost usage. It mirrors Enhesa's Angular + TypeScript frontend stack.
+`atlas-frontend` is the browser client for the Document Research RegDoc Q&A demo. It lets users ask regulatory-document questions, receive streamed answers, inspect source citations, and monitor per-key token and cost usage. It is built with Angular and TypeScript.
 
 ## Architecture overview
 
