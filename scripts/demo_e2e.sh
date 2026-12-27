@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # FE-9 — End-to-end UI demo script
 #
-# Demonstrates the full Atlas frontend flow:
+# Demonstrates the full Document Research frontend flow:
 #   1. Start the gateway (Mock provider — no upstream LLM needed)
 #   2. Open the chat page, ask a question, receive a streamed cited answer
 #   3. Verify the CitationsPanel renders source IDs from [src:xxx] markers
@@ -30,7 +30,7 @@ cleanup() {
 trap cleanup EXIT
 
 echo "=================================================="
-echo "  Atlas Frontend — End-to-End Demo (FE-9)"
+echo "  Document Research Frontend — End-to-End Demo (FE-9)"
 echo "=================================================="
 echo ""
 

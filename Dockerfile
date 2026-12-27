@@ -26,7 +26,7 @@ FROM nginx:1.27.5-alpine3.21 AS runtime
 # Remove the default nginx config
 RUN rm /etc/nginx/conf.d/default.conf
 
-# Drop-in the Atlas SPA config
+# Drop-in the Document Research SPA config
 COPY deploy/nginx/nginx.conf /etc/nginx/conf.d/atlas.conf
 
 # Copy the Angular production build artefacts from the build stage
