@@ -144,7 +144,10 @@
 }
 
 @media (max-width: 640px) {
-  .masthead { gap: 1rem; padding: 0 1rem; }
+  .masthead { gap: 0.6rem; padding: 0 0.75rem; }
+  .brand { gap: 0.5rem; }
+  .brand__mark { flex: none; width: 32px; height: 32px; }
+  .brand__name { font-size: 0.92rem; line-height: 1.1; }
   .brand__eyebrow { display: none; }
   .nav__no { display: none; }
 }

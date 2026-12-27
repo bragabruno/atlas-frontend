@@ -1,6 +1,6 @@
 apiVersion: v2
 name: atlas-frontend
-description: Atlas RegDoc Q&A SPA — nginx static serve on AKS with Argo Rollouts canary.
+description: Document Research RegDoc Q&A SPA — nginx static serve on AKS with Argo Rollouts canary.
 type: application
 
 # Chart version — bump on every chart change (semver).

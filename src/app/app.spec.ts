@@ -15,11 +15,11 @@ describe('App', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
 
-  it('renders the Atlas masthead', async () => {
+  it('renders the Document Research masthead', async () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.brand__name')?.textContent).toContain('Atlas');
+    expect(compiled.querySelector('.brand__name')?.textContent).toContain('Document Research');
   });
 });
